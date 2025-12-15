@@ -1,0 +1,110 @@
+body{
+     margin:0;
+     height:100vh;
+     font-family:Arial,Helvatica,sans-serif;
+     }
+
+/* BACKGROUND IMAGE */
+.page{
+     height:100vh;
+     width:100%;
+     background-image: url(Aesthetic\ pic\ bg.jpg);
+     background-size:cover;
+     background-position:center;
+     display:flex;
+     justify-content:center;
+     align-items:center;
+     }
+
+/*  LOGIN BOX  */
+
+.login_card{
+     width:360px;
+     padding:35px;
+     border-radius:20px;
+     background: rgba(255,255,255,0.15);
+     backdrop-filter:blur(7px);
+     color:#fff;
+     display:flex;
+     flex-direction:column;
+     }
+
+/*  HEADING  */
+
+.login_card h2{
+     text-align:center;
+     margin-bottom:30px;
+     font-size:26px;
+     background: linear-gradient(rgb(0, 195, 255),rgba(42, 252, 0, 0.592));
+     -webkit-background-clip: text;
+     background-clip: text;
+     color: transparent;
+     }
+
+/*  INPUT FIELDS  */
+
+.field{
+     display:flex;
+     flex-direction:column;
+     margin-bottom:22px;
+     }
+
+.field label{
+     font-size:14px;
+     margin-bottom:6px;
+     }
+
+.field input{
+     background:transparent;
+     border:none;
+     border-bottom:2px solid #fff;
+     padding:8px 5px;
+     color:#fff;
+     outline:none;
+     }
+
+/*  REMEMBER & FORGOT  */
+
+.row{
+     display:flex;
+     justify-content:space-between;
+     align-items:center;
+     font-size:13px;
+     }
+
+.remember{
+     display:flex;
+     align-items:center;
+     gap:6px;
+     }
+
+.row a{
+     color:#fff;
+     text-decoration:none;
+     }
+
+/*  BUTTON  */
+
+.login_card button{
+     margin-top:25px;
+     padding:12px;
+     border:none;
+     border-radius:25px;
+     background:#fff;
+     font-size:16px;
+     cursor:pointer;
+     }
+
+/*  REGISTER  */
+
+.register{
+     margin-top:20px;
+     text-align:center;
+     font-size:14px;
+     }
+
+.register a{
+     color:#fff;
+     font-weight:bold;
+     text-decoration:none;
+     }
